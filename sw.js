@@ -6,7 +6,7 @@ const APP = 'infra-app-v1';
 const TESELAS = 'infra-teselas-v1';
 const MAX_TESELAS = 8000;
 const BASE = [
-  './', 'index.html', 'manifest.webmanifest', 'css/app.css',
+  './', 'index.html', 'manifest.webmanifest', 'css/app.css', 'firma.js',
   'js/app.js', 'js/catalogo.js', 'js/config.js', 'js/datos.js', 'js/db.js',
   'vendor/leaflet.js', 'vendor/leaflet.css', 'vendor/leaflet-geoman.js', 'vendor/leaflet-geoman.css', 'vendor/supabase.js',
   'vendor/images/layers.png', 'vendor/images/layers-2x.png', 'vendor/images/marker-icon.png', 'vendor/images/marker-icon-2x.png', 'vendor/images/marker-shadow.png',
